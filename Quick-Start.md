@@ -1,10 +1,3 @@
----
-title: Quick Start
-keywords: Tiger Securities、Tiger API、 Open API
-description: Tiger Open API help document
-
----
-
 It is required to deposit funds in the tiger account in advance, before the developer accesses the open platform. After the deposit, you can register as a developer.
 
 ### Register Developer Information
